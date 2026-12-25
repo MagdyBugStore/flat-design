@@ -35,15 +35,28 @@ dialog img{max-width:100%;max-height:100%;border-radius:8px}
 <header>
   <h1>تصميم فرش الشقة</h1>
   <p>رسيبشن، 3 أوض نوم، مطبخ، حمام، وأوضة غسيل. دوس على أي صورة عشان تكبر.</p>
+  <p><a href="walk/" style="display:inline-block;background:var(--accent);color:#fff;border-radius:8px;padding:8px 20px;text-decoration:none;font-weight:600">امشي جوه الشقة 3D</a> <a href="building/" style="display:inline-block;background:var(--card);color:var(--ink);border:1px solid var(--accent);border-radius:8px;padding:8px 20px;text-decoration:none;font-weight:600">العمارة 3D</a></p>
 </header>
 <nav>
-  <a href="#plan">المسقط</a><a href="#reception">الرسيبشن</a><a href="#kitchen">المطبخ</a><a href="#master">أوضة النوم</a><a href="#kids">الأولاد والبنات</a><a href="#bath">الحمام والغسيل</a>
+  <a href="#building">العمارة</a><a href="#plan">المسقط</a><a href="#reception">الرسيبشن</a><a href="#kitchen">المطبخ</a><a href="#master">أوضة النوم</a><a href="#kids">الأولاد والمكتب</a><a href="#bath">الحمام والغسيل</a>
 </nav>
 <main>
+  <section id="building">
+    <h2>العمارة</h2>
+    <p>أرضي + 5 أدوار، و4 شقق في الدور.</p>
+    <div class="grid">
+      <button><img src="img/building_corner.jpg" loading="lazy" width="1500" height="1050" alt="العمارة من الركن"></button>
+      <button><img src="img/building_front.jpg" loading="lazy" width="1500" height="1050" alt="واجهة العمارة"></button>
+      <button><img src="img/building_top.jpg" loading="lazy" width="1500" height="1050" alt="العمارة من فوق"></button>
+      <button><img src="img/floor_plan_4flats.png" loading="lazy" width="1288" height="2125" alt="مسقط الدور بأربع شقق"></button>
+      <button><img src="img/facade_6floors.png" loading="lazy" width="1711" height="1171" alt="رسم الواجهة"></button>
+    </div>
+  </section>
   <section id="plan">
     <h2>المسقط</h2>
     <p>الأزرق شباك، والأحمر باب.</p>
     <div class="plan"><button><img src="img/0_plan_labeled.jpg" width="825" height="1200" alt="مسقط الشقة من فوق بالمقاسات"></button></div>
+    <div class="plan" style="margin-top:14px"><button><img src="img/0_plan_2d.png" loading="lazy" width="1282" height="2084" alt="مسقط 2D للشقة"></button></div>
     <div class="grid" style="margin-top:14px"><button><img src="img/1_isometric.jpg" loading="lazy" width="1125" height="788" alt="منظور للشقة كلها"></button></div>
   </section>
   <section id="reception">
@@ -72,16 +85,17 @@ dialog img{max-width:100%;max-height:100%;border-radius:8px}
     </div>
   </section>
   <section id="kids">
-    <h2>الأولاد والبنات</h2>
-    <p>كل أوضة فيها سريرين ومكتب ودولاب.</p>
+    <h2>أوضة الأولاد والمكتب</h2>
+    <p>أوضة الأولاد فيها سريرين ومكتب ودولاب. التانية PC setup ومكتبة وكنبة بتتفرد سرير للضيوف.</p>
     <div class="grid">
       <button><img src="img/9_boys_room.jpg" loading="lazy" width="1125" height="788" alt="أوضة الأولاد"></button>
-      <button><img src="img/10_girls_room.jpg" loading="lazy" width="1125" height="788" alt="أوضة البنات"></button>
+      <button><img src="img/10_girls_room.jpg" loading="lazy" width="1125" height="788" alt="مكتب وأوضة ضيوف"></button>
+      <button><img src="img/13_pc_setup.jpg" loading="lazy" width="1125" height="788" alt="PC setup على المكتب"></button>
     </div>
   </section>
   <section id="bath">
     <h2>الحمام والغسيل</h2>
-    <p>دش وقاعدة وحوض، وأوضة صغيرة فيها غسالة ومجفف ورفوف.</p>
+    <p>دش وقاعدة وحوض، ومنور الغسيل فيه الغسالة وسخان الغاز.</p>
     <div class="grid">
       <button><img src="img/11_bathroom.jpg" loading="lazy" width="1125" height="788" alt="الحمام"></button>
       <button><img src="img/12_laundry.jpg" loading="lazy" width="1125" height="788" alt="أوضة الغسيل"></button>

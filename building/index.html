@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>العمارة</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#afc9e8;font-family:"Segoe UI",Tahoma,sans-serif;color:#1f2320}
+#view{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+header{position:fixed;top:14px;right:18px;pointer-events:none}h1{margin:0;font-size:1.5rem}header p{margin:0}
+nav{position:fixed;bottom:18px;left:0;right:0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+button,nav a{font:600 1rem/1 inherit;font-family:inherit;min-height:46px;display:inline-flex;align-items:center;padding:0 1.3rem;border-radius:6px;border:1px solid #3f5245;background:#fbfaf7;color:#3f5245;text-decoration:none;cursor:pointer}
+#msg{position:fixed;top:50%;width:100%;text-align:center}.ready #msg{display:none}
+</style>
+</head>
+<body>
+<canvas id="view" aria-label="العمارة ثلاثية الأبعاد"></canvas>
+<header><h1>العمارة</h1><p>أرضي + 5، و4 شقق في الدور. اسحب عشان تلف.</p></header>
+<p id="msg">بيحمّل العمارة…</p>
+<nav><button id="front">الواجهة</button><button id="corner">من الركن</button><a href="../walk/">امشي جوه الشقة</a><a href="../">الصور</a></nav>
+<script src="app.js"></script>
+</body>
+</html>
